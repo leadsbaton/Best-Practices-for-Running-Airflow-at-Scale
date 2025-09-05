@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="UTF-8">
-  <title>Modern Data Platforms for Operationalizing Generative AI at Scale</title>
+  <title>Best Practices for Running Airflow at Scale</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Tailwind CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -13,20 +13,19 @@
 
   <!-- Navbar -->
   <div id="navbar"></div>
-  <!-- Banner -->
-  <!-- Correct image reference -->
 
+  <!-- Banner Images -->
   <div class="max-w-5xl mx-auto mt-6">
-    <img src="assets/images/image20a.png" alt="Simpplr Banner" class="w-full">
+    <img src="assets/images/IMAGE21A.png" alt="Simpplr Banner" class="w-full">
   </div>
   <div class="max-w-5xl mx-auto mt-6">
-    <img src="assets/images/image20b.png" alt="Webinar Banner" class="w-full rounded-sm shadow">
+    <img src="assets/images/IMAGE21B.png" alt="Webinar Banner" class="w-full rounded-sm shadow">
   </div>
+
   <!-- Title + Register -->
-  <div class="max-w-5xl mx-auto mt-12 text-center"> <!-- increased spacing -->
+  <div class="max-w-5xl mx-auto mt-12 text-center">
     <h1 class="text-3xl md:text-4xl font-semibold text-gray-900 leading-snug mb-8">
-      Modern Data Platforms for
-      Operationalizing Generative AI at Scale
+      Best Practices for Running Airflow at Scale
     </h1>
     <button id="registerBtn"
       class="mb-12 bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded font-semibold shadow">
@@ -34,45 +33,83 @@
     </button>
   </div>
 
-
-
-  <!-- Content -->
+  <!-- Main Content -->
   <div class="max-w-5xl mx-auto text-gray-800 space-y-4 px-4">
     <p>
-      GenAI is currently evolving faster than most organizations can adapt. From AI copilots and
-      chatbots to custom LLMs and autonomous agents, the use cases are exploding. At the same
-      time, most data platforms were not built for GenAI — they were built to power dashboards
-      and batch analytics.
+      Leading companies like Uber, Ford, and LinkedIn rely on Apache Airflow to orchestrate
+      hundreds of thousands of tasks daily. However, scaling multiple Airflow deployments
+      effectively requires optimized resource management, streamlined workflow development,
+      and robust observability to avoid performance bottlenecks and developer inefficiencies.
     </p>
 
     <p>
-      The table stakes have shifted dramatically. Operationalizing GenAI at scale requires the
-      ability to manage large volumes of unstructured data, low-latency inference, real-time
-      context delivery, retrieval- augmented generation (RAG), and prompt orchestration — just to
-      name a few. If your infrastructure cannot support these types of workloads reliably and at
-      scale, your GenAI investments will stall.
+      Join this webinar to discover practical strategies for running Airflow efficiently at scale.
     </p>
-    <h2 class="font-semibold"> Join this September 30th roundtable webinar to learn the following:</h2>
+
+    <h2 class="font-semibold">You'll learn:</h2>
     <ul class="list-disc pl-6 space-y-1">
-      <li>Key requirements for modern data platforms</li>
-      <li>Best practices for integrating vector databases, feature stores, and retrieval systems</li>
-      <li>How to manage unstructured data and real-time pipelines at scale</li>
-      <li> Security, governance, and compliance for GenAI in the enterprise</li>
+      <li>How to select and optimize Airflow configurations tailored to your workloads.</li>
+      <li>Techniques for automating Airflow infrastructure management with Terraform, REST APIs,
+        and self-service platforms.</li>
+      <li>Ways to accelerate workflow development using templating tools.</li>
+      <li>Approaches to standardize shared code libraries to reduce redundancy.</li>
+      <li>How to maintain the health of your Airflow environments and enhance visibility into
+        complex workflows.</li>
     </ul>
+
     <p>
-      Reserve your seat today!
+      Whether engineering resilient pipelines or managing scalable Airflow infrastructure, this
+      session will equip you with actionable insights for successful Airflow operations.
+    </p>
+
+    <p class="font-medium">
+      Don’t miss this live event on <span class="font-bold">Tuesday, August 5th, 11 AM PT / 2 PM ET.</span>
     </p>
 
     <p>
       <span id="registerText" class="text-red-600 font-bold cursor-pointer hover:underline">REGISTER NOW</span>
-      to attend the webinar <span class="font-bold"> Modern Data Platforms for Operationalizing
-        Generative AI at Scale.</span>
-    <p class="font-medium">
-      Don’t miss this live event on <span class="font-bold">Tuesday, September 30, 11:00 AM PT / 2:00 PM ET.</span>
-    </p>
+      to attend the webinar <span class="font-bold">Best Practices for Running Airflow at Scale.</span>
     </p>
   </div>
 
+  <!-- Speakers & Moderator Section -->
+  <div class="max-w-5xl mx-auto mt-16 px-4">
+
+    <!-- 3 Column Layout -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+
+      <!-- Speaker 1 -->
+      <div>
+        <h3 class="text-green-600 font-bold uppercase mb-8">Speakers</h3>
+
+        <img src="assets/images/IMAGE21C.png" alt="Naveen Sukumar"
+          class="w-28 h-28 md:w-32 md:h-32 rounded-full mx-auto mb-3 shadow">
+        <p class="font-semibold">Naveen Sukumar</p>
+        <p class="text-sm text-gray-600">Head of Product Marketing<br>DevRel Astronomer</p>
+      </div>
+
+      <!-- Speaker 2 -->
+      <div>
+        <h3 class="text-green-600 font-bold uppercase mb-8 invisible">.</h3>
+
+        <img src="assets/images/IMAGE21D.png" alt="Jacob Roach"
+          class="w-28 h-28 md:w-32 md:h-32 rounded-full mx-auto mb-3 shadow">
+        <p class="font-semibold">Jacob Roach</p>
+        <p class="text-sm text-gray-600">Field Data Engineer<br>Astronomer</p>
+      </div>
+
+      <!-- Moderator -->
+      <div>
+        <h3 class="text-green-600 font-bold uppercase mb-8">Moderator</h3>
+
+        <img src="assets/images/IMAGE21E.png" alt="Stephen Faig"
+          class="w-28 h-28 md:w-32 md:h-32 rounded-full mx-auto mb-3 shadow">
+        <p class="font-semibold">Stephen Faig</p>
+        <p class="text-sm text-gray-600">Research Director<br>Unisphere Research and DBTA</p>
+      </div>
+
+    </div>
+  </div>
 
   <!-- Footer -->
   <div id="footer" class="mt-12"></div>
